@@ -1,6 +1,7 @@
-**Танки**
+# **Танки**
 
-***
+## Ранняя игра
+
 1. Pilot
 1. Tinker
 1. Scout
@@ -21,25 +22,30 @@
 1. Acid Tank
 1. AMS Tank
 1. Exploder
+
+## Средняя игра
+
 1. Architect
-1. Goblin Tank
-1. Earth Robot
-1. Darkness Tank
-1. Chrono Jumper
-1. Horizon
-1. Displacer
-1. Sky Tank
-1. Hunter
-1. Demon Tank
-1. Flamer Tank
-1. Frost Robot
-1. Loyalist
-1. Goliath
-1. Sky Fortress
-1. Squad Tank
-1. Infernal Robot
-1. Titan
-1. Miner Tank
-1. Black Paragon
-1. Reanimator
-1. Juggernaut
+3. Goblin Tank
+4. Earth Robot
+5. Darkness Tank
+6. Chrono Jumper
+7. Horizon
+8. Displacer
+
+## Поздняя игра
+1.  Sky Tank
+10. Hunter
+11. Demon Tank
+12. Flamer Tank
+13. Frost Robot
+14. Loyalist
+15. Goliath
+16. Sky Fortress
+17. Squad Tank
+18. Infernal Robot
+19. Titan
+20. Miner Tank
+21. Black Paragon
+22. Reanimator
+23. Juggernaut
